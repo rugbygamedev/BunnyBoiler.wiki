@@ -1,5 +1,5 @@
 # Winning
-You will loose the game if the water and thus the bunny boils. You will win the game when the bunny escapes from the pan and jumps off the stove.
+You will win the game when the bunny escapes from the pan and jumps off the stove. You will loose the game if the water, and thus the bunny, boils.
 
 # Player Actions
 * Accelerometers – You can knock the device to knock the pan from one hob to the next. This can be done in the four directions.
